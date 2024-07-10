@@ -12,14 +12,10 @@ To get started with Ultraterrestrial, follow these steps:
     ```
 3. **Install dependencies**:
     ```bash
-    npm install
+    pnpm install
     ```
 4. **Run the project**:
     ```bash
-    npm start
+    pnpm start
     ```
 
-## Prerequisites
-
-- Node.js
-- npm
